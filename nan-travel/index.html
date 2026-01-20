@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<title>รายงานเว็บไซต์แนะนำสถานที่ท่องเที่ยวจังหวัดน่าน</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+    margin:0;
+    font-family:"Segoe UI", sans-serif;
+    background:#f4f6f8;
+}
+
+/* หน้าแรก */
+.hero{
+    background:
+        linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)),
+        url("images/nan.jpg") center/cover no-repeat;
+    color:white;
+    padding:160px 40px;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:68px;
+}
+
+.hero p{
+    max-width:1100px;
+    margin:auto;
+    font-size:22px;
+    line-height:2.2;
+}
+
+/* การ์ด */
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:30px;
+    padding:70px;
+}
+
+.card{
+    background:white;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 6px 18px rgba(0,0,0,0.15);
+}
+
+.card img{
+    width:100%;
+    height:230px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:25px;
+}
+
+.card-content h3{
+    font-size:28px;
+}
+
+.card-content p{
+    font-size:18px;
+}
+
+button{
+    margin-top:14px;
+    padding:12px 28px;
+    font-size:18px;
+    background:#2c7a7b;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+/* หน้าย่อย */
+section{
+    display:none;
+    padding:80px;
+    max-width:1200px;
+    margin:auto;
+}
+
+section h2{
+    font-size:48px;
+}
+
+section img{
+    width:100%;
+    max-height:480px;
+    object-fit:cover;
+    border-radius:18px;
+    margin:30px 0;
+}
+
+section p{
+    font-size:22px;
+    line-height:2.3;
+}
+
+.ref{
+    margin-top:30px;
+    font-size:18px;
+    color:#555;
+}
+
+.back{
+    margin-top:40px;
+    display:inline-block;
+    font-size:20px;
+    color:#2c7a7b;
+    cursor:pointer;
+}
+
+footer{
+    background:#1f2933;
+    color:#ccc;
+    text-align:center;
+    padding:30px 20px;
+    font-size:18px;
+}
+</style>
+</head>
+
+<body>
+
+<div id="home">
+<div class="hero">
+<h1>จังหวัดน่าน</h1>
+<p>
+จังหวัดน่านเป็นจังหวัดในภาคเหนือของประเทศไทย
+มีประวัติศาสตร์ยาวนานและเคยเป็นนครรัฐอิสระในอดีต
+ภูมิประเทศส่วนใหญ่เป็นภูเขาสูงและที่ราบแคบตามลุ่มแม่น้ำน่าน
+ส่งผลให้จังหวัดน่านมีทรัพยากรธรรมชาติที่อุดมสมบูรณ์
+รวมถึงมีเอกลักษณ์ทางศิลปวัฒนธรรมล้านนาที่โดดเด่น
+ประชาชนยังคงรักษาวิถีชีวิต ประเพณี และภูมิปัญญาท้องถิ่นไว้ได้เป็นอย่างดี
+จังหวัดน่านจึงเป็นแหล่งท่องเที่ยวที่มีคุณค่า
+ทั้งในด้านประวัติศาสตร์ วัฒนธรรม และธรรมชาติ
+</p>
+</div>
+
+<div class="cards">
+
+<div class="card">
+<img src="images/wat.jpg">
+<div class="card-content">
+<h3>วัดภูมินทร์</h3>
+<p>โบราณสถานสำคัญทางศิลปกรรมล้านนา</p>
+<button onclick="openPage('wat')">ดูรายละเอียด</button>
+</div>
+</div>
+
+<div class="card">
+<img src="images/doi.jpg">
+<div class="card-content">
+<h3>ดอยเสมอดาว</h3>
+<p>แหล่งท่องเที่ยวเชิงธรรมชาติ</p>
+<button onclick="openPage('doi')">ดูรายละเอียด</button>
+</div>
+</div>
+
+<div class="card">
+<img src="images/bo.jpg">
+<div class="card-content">
+<h3>บ่อเกลือสินเธาว์</h3>
+<p>ภูมิปัญญาการผลิตเกลือโบราณ</p>
+<button onclick="openPage('bo')">ดูรายละเอียด</button>
+</div>
+</div>
+
+<div class="card">
+<img src="images/pha.jpg">
+<div class="card-content">
+<h3>ผาชู้</h3>
+<p>จุดชมวิวธรรมชาติ</p>
+<button onclick="openPage('pha')">ดูรายละเอียด</button>
+</div>
+</div>
+
+<div class="card">
+<img src="images/si.jpg">
+<div class="card-content">
+<h3>วัดพระธาตุแช่แห้ง</h3>
+<p>ศาสนสถานคู่บ้านคู่เมืองน่าน</p>
+<button onclick="openPage('si')">ดูรายละเอียด</button>
+</div>
+</div>
+
+</div>
+</div>
+
+<section id="wat">
+<h2>วัดภูมินทร์</h2>
+<img src="images/wat.jpg">
+<p>
+วัดภูมินทร์ตั้งอยู่ในตำบลในเวียง อำเภอเมืองน่าน จังหวัดน่าน
+เป็นวัดเก่าแก่ที่สร้างขึ้นในสมัยอาณาจักรล้านนา
+มีลักษณะสถาปัตยกรรมแบบจัตุรมุขหนึ่งเดียวในประเทศไทย
+ภายในประดิษฐานพระพุทธรูปจำนวนสี่องค์หันออกทั้งสี่ทิศ
+สะท้อนถึงคติความเชื่อทางพระพุทธศาสนาในอดีต
+วัดแห่งนี้มีชื่อเสียงจากภาพจิตรกรรมฝาผนัง
+ซึ่งถ่ายทอดวิถีชีวิต ความเป็นอยู่ และค่านิยมของชุมชนเมืองน่าน
+จิตรกรรมดังกล่าวเป็นหลักฐานทางประวัติศาสตร์
+และเป็นแหล่งศึกษาศิลปกรรมล้านนาที่สำคัญ
+วัดภูมินทร์จึงมีบทบาททั้งด้านศาสนา วัฒนธรรม และการท่องเที่ยว
+</p>
+<div class="ref">
+ที่ตั้ง: ตำบลในเวียง อำเภอเมืองน่าน จังหวัดน่าน<br>
+แหล่งอ้างอิง: วิกิพีเดีย สารานุกรมเสรี
+</div>
+<div class="back" onclick="goHome()">← กลับหน้าหลัก</div>
+</section>
+
+<section id="doi">
+<h2>ดอยเสมอดาว</h2>
+<img src="images/doi.jpg">
+<p>
+ดอยเสมอดาวตั้งอยู่ในเขตอุทยานแห่งชาติศรีน่าน
+อำเภอนาน้อย จังหวัดน่าน
+เป็นแหล่งท่องเที่ยวทางธรรมชาติที่ได้รับความนิยม
+พื้นที่มีลักษณะเป็นสันเขาสูงและเปิดโล่ง
+สามารถมองเห็นทิวทัศน์ของภูเขาและแม่น้ำน่านได้อย่างกว้างไกล
+ในช่วงเช้าจะเกิดปรากฏการณ์ทะเลหมอกปกคลุมหุบเขา
+ช่วงเย็นสามารถชมพระอาทิตย์ตกได้อย่างสวยงาม
+ในเวลากลางคืนสามารถมองเห็นดวงดาวได้อย่างชัดเจน
+เหมาะสำหรับการท่องเที่ยวเชิงอนุรักษ์
+และการศึกษาระบบนิเวศบนพื้นที่สูง
+</p>
+<div class="ref">
+ที่ตั้ง: อุทยานแห่งชาติศรีน่าน อำเภอนาน้อย จังหวัดน่าน<br>
+แหล่งอ้างอิง: วิกิพีเดีย สารานุกรมเสรี
+</div>
+<div class="back" onclick="goHome()">← กลับหน้าหลัก</div>
+</section>
+
+<section id="bo">
+<h2>บ่อเกลือสินเธาว์</h2>
+<img src="images/bo.jpg">
+<p>
+บ่อเกลือสินเธาว์ตั้งอยู่ในอำเภอบ่อเกลือ จังหวัดน่าน
+เป็นแหล่งผลิตเกลือภูเขาที่มีความเก่าแก่หลายร้อยปี
+ชาวบ้านในพื้นที่ใช้น้ำเกลือจากใต้ดินมาต้ม
+เพื่อสกัดเกลือสำหรับใช้ในชีวิตประจำวัน
+กระบวนการผลิตยังคงใช้วิธีการแบบดั้งเดิม
+ซึ่งสืบทอดกันมาหลายชั่วอายุคน
+เกลือสินเธาว์เป็นผลิตภัณฑ์ที่สะท้อนภูมิปัญญาท้องถิ่น
+และมีความสำคัญต่อเศรษฐกิจของชุมชน
+สถานที่แห่งนี้จึงเป็นแหล่งเรียนรู้ทางวัฒนธรรม
+และการท่องเที่ยวเชิงวิถีชีวิตที่สำคัญของจังหวัดน่าน
+</p>
+<div class="ref">
+ที่ตั้ง: อำเภอบ่อเกลือ จังหวัดน่าน<br>
+แหล่งอ้างอิง: วิกิพีเดีย สารานุกรมเสรี
+</div>
+<div class="back" onclick="goHome()">← กลับหน้าหลัก</div>
+</section>
+
+<section id="pha">
+<h2>ผาชู้</h2>
+<img src="images/pha.jpg">
+<p>
+ผาชู้เป็นจุดชมวิวธรรมชาติที่ตั้งอยู่บนพื้นที่สูงของจังหวัดน่าน
+สามารถมองเห็นทิวทัศน์ของภูเขาและผืนป่าได้อย่างกว้างขวาง
+บริเวณโดยรอบมีบรรยากาศเงียบสงบและอากาศบริสุทธิ์
+เหมาะสำหรับการพักผ่อนและการท่องเที่ยวเชิงนิเวศ
+เป็นจุดชมพระอาทิตย์ขึ้นและพระอาทิตย์ตกที่สวยงาม
+สถานที่แห่งนี้เหมาะสำหรับการถ่ายภาพภูมิทัศน์
+และการศึกษาลักษณะภูมิประเทศของภาคเหนือ
+ผาชู้มีบทบาทในการส่งเสริมการท่องเที่ยวเชิงธรรมชาติ
+และสะท้อนถึงความอุดมสมบูรณ์ของทรัพยากรธรรมชาติในจังหวัดน่าน
+</p>
+<div class="ref">
+ที่ตั้ง: จังหวัดน่าน<br>
+แหล่งอ้างอิง: วิกิพีเดีย สารานุกรมเสรี
+</div>
+<div class="back" onclick="goHome()">← กลับหน้าหลัก</div>
+</section>
+
+<section id="si">
+<h2>วัดพระธาตุแช่แห้ง</h2>
+<img src="images/si.jpg">
+<p>
+วัดพระธาตุแช่แห้งตั้งอยู่ในตำบลม่วงตึ๊ด อำเภอภูเพียง จังหวัดน่าน
+เป็นศาสนสถานสำคัญที่มีประวัติยาวนาน
+ภายในวัดประดิษฐานพระธาตุแช่แห้ง
+ซึ่งเป็นพระธาตุประจำปีเกิดของผู้ที่เกิดปีเถาะ
+วัดแห่งนี้เป็นศูนย์กลางกิจกรรมทางศาสนา
+และประเพณีสำคัญของชุมชนท้องถิ่น
+สถาปัตยกรรมของวัดเป็นแบบล้านนา
+สะท้อนถึงศิลปกรรมและความเชื่อในอดีต
+วัดพระธาตุแช่แห้งจึงเป็นศูนย์รวมจิตใจของชาวน่าน
+และเป็นแหล่งท่องเที่ยวทางศาสนาที่สำคัญของจังหวัด
+</p>
+<div class="ref">
+ที่ตั้ง: ตำบลม่วงตึ๊ด อำเภอภูเพียง จังหวัดน่าน<br>
+แหล่งอ้างอิง: วิกิพีเดีย สารานุกรมเสรี
+</div>
+<div class="back" onclick="goHome()">← กลับหน้าหลัก</div>
+</section>
+
+<footer>
+© 2026 Nan Tourism  <br>
+68018998 Phonlawat
+</footer>
+
+<script>
+function openPage(id){
+    document.getElementById("home").style.display="none";
+    document.querySelectorAll("section").forEach(s=>s.style.display="none");
+    document.getElementById(id).style.display="block";
+}
+function goHome(){
+    document.querySelectorAll("section").forEach(s=>s.style.display="none");
+    document.getElementById("home").style.display="block";
+}
+</script>
+
+</body>
+</html>
